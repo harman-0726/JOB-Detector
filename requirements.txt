@@ -1,0 +1,6 @@
+streamlit==1.38.0
+scikit-learn==1.5.1
+pandas==2.2.2
+pillow==10.4.0
+pytesseract==0.3.13
+groq==0.11.0
